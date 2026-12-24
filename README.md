@@ -15,7 +15,7 @@ Free, with no ads. For Android, Windows and any browser.
 
 <a href="https://youtu.be/UYyeB01YNSE"><img src="assets/intro.jpg" width="760" alt="Watch the Duo intro on YouTube (1 min 13 s)"></a>
 
-[Watch the intro](https://youtu.be/UYyeB01YNSE)
+[Watch the intro](https://youtu.be/UYyeB01YNSE) · [Try the live demo](https://duo-expense.web.app/?demo) (no account needed) · [See all features](https://duo-expense.web.app/?features)
 
 </div>
 
