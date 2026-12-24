@@ -1,13 +1,71 @@
+<div align="center">
+
+<img src="https://duo-expense.web.app/icon-192.png" width="88" alt="Duo logo">
+
 # Duo
 
-Track your spending, share expenses with your partner and split trips with friends.
+**Your money, together.**
 
-**Website:** [duo-expense.web.app](https://duo-expense.web.app). Use Duo in any browser; nothing to install.
+Track what you spend, share bills with your partner, and split trips with friends.<br>
+Free, with no ads. For Android, Windows and any browser.
 
-## Downloads
+[![Android](https://img.shields.io/badge/Android-Download_5.19-16171b?style=for-the-badge&logo=android&logoColor=white&labelColor=3ddc84)](https://github.com/ranjan-sarkar/duo-release/releases/download/android-v5.19/Duo-5.19.apk)
+[![Windows](https://img.shields.io/badge/Windows-Download_5.9.0-16171b?style=for-the-badge&labelColor=0078d4)](https://github.com/ranjan-sarkar/duo-release/releases/download/windows-v5.9.0/Duo-Setup-5.9.0.exe)
+[![Web](https://img.shields.io/badge/Web-Open_Duo-16171b?style=for-the-badge&labelColor=7a8f1a)](https://duo-expense.web.app)
 
-- **Windows app:** [Duo for Windows](https://github.com/ranjan-sarkar/duo-release/releases?q=windows&expanded=true). Get the newest `Duo-Setup-*.exe`. After that it updates itself from the Update button.
-- **Android app:** [Duo for Android](https://github.com/ranjan-sarkar/duo-release/releases?q=android&expanded=true). Get the newest `.apk` (for invited testers).
-- **All releases:** [Releases](https://github.com/ranjan-sarkar/duo-release/releases)
+<a href="https://youtu.be/UYyeB01YNSE"><img src="assets/intro.jpg" width="760" alt="Watch the Duo intro on YouTube (1 min 13 s)"></a>
 
-This repository holds the installers only. The source is private.
+[Watch the intro](https://youtu.be/UYyeB01YNSE)
+
+</div>
+
+## Get Duo
+
+| Your device | How to get it |
+| --- | --- |
+| **Android** 7 or later | [Download Duo 5.19](https://github.com/ranjan-sarkar/duo-release/releases/download/android-v5.19/Duo-5.19.apk), open the file and tap Install |
+| **Windows** 10 or 11 | [Download Duo 5.9.0](https://github.com/ranjan-sarkar/duo-release/releases/download/windows-v5.9.0/Duo-Setup-5.9.0.exe) and run it |
+| **iPhone and iPad** | Open [duo-expense.web.app](https://duo-expense.web.app) in Safari, then Share → Add to Home Screen |
+| **Mac, Linux, anything else** | Use [duo-expense.web.app](https://duo-expense.web.app) in your browser |
+
+Sign in with the same account everywhere and your entries stay in sync.
+
+<details>
+<summary><b>Your phone or PC shows a warning?</b></summary>
+
+<br>
+
+Duo isn't in the Play Store or Microsoft Store, so your device asks before it installs.
+
+- **Android:** if asked, allow your browser to install unknown apps, then go back and tap Install.
+- **Windows:** if "Windows protected your PC" appears, choose **More info**, then **Run anyway**. The installer isn't code-signed.
+
+Only download Duo from this page or from [duo-expense.web.app](https://duo-expense.web.app).
+
+</details>
+
+## What it does
+
+<img src="assets/screens.webp" alt="Five Duo screens: adding an expense, monthly stats, sharing with a partner, a group trip and investments">
+
+- **Add it in seconds.** Type the amount, pick a category, save. Rent and other regular bills can fill themselves in.
+- **See where your money goes.** Spending by day, week, month and year, by category, and compared with last month.
+- **Catch overspending early.** Set a limit for the month, the week or one category, and see what's left.
+- **Share with your partner.** Connect with a code and keep one running balance. Your own entries stay yours.
+- **Split trips and groups.** Equal, exact, percentage or share splits. Duo works out who owes whom, in the fewest payments.
+- **Watch your investments.** Keep SIPs, stocks and deposits next to your spending, and see what's due next.
+- **Works offline.** Add entries without a connection; they sync later.
+- **Export any time.** Excel, PDF or CSV.
+- **Made for your phone.** Home screen widgets and fingerprint lock on Android, and light, dark and accent colours everywhere.
+
+## Updates
+
+Duo tells you when a new version is ready, and you update from inside the app. Older versions and what changed are in [Releases](https://github.com/ranjan-sarkar/duo-release/releases).
+
+## Privacy
+
+No ads, no analytics, and your data is not sold. Read the [privacy policy](https://duo-expense.web.app/privacy.html).
+
+---
+
+<sub>This repository holds the installers. The source code is private.</sub>
