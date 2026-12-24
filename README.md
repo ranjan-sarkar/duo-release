@@ -46,7 +46,28 @@ Only download Duo from this page or from [duo-expense.web.app](https://duo-expen
 
 ## What it does
 
-<img src="assets/screens.webp" alt="Five Duo screens: adding an expense, monthly stats, sharing with a partner, a group trip and investments">
+<table>
+  <tr>
+    <td width="33%" align="center"><b>Your month at a glance</b><br><br><img src="assets/home.webp" width="260" alt="Animation: switching Home between week and month, then scrolling the entries"></td>
+    <td width="33%" align="center"><b>Add and split a bill</b><br><br><img src="assets/add.webp" width="260" alt="Animation: typing an amount, splitting it with Sam and saving"></td>
+    <td width="33%" align="center"><b>See where it goes</b><br><br><img src="assets/stats.webp" width="260" alt="Animation: monthly stats by category, spending pace and the calendar"></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><b>Settle up</b><br><br><img src="assets/settle.webp" width="260" alt="Animation: opening Sam in Shared and settling the balance"></td>
+    <td width="33%" align="center"><b>Trips, split fairly</b><br><br><img src="assets/group.webp" width="260" alt="Animation: opening the Goa Trip group and its balances"></td>
+    <td width="33%" align="center"><b>Investments</b><br><br><img src="assets/invest.webp" width="260" alt="Animation: scrolling the investments page to its growth chart"></td>
+  </tr>
+</table>
+
+<div align="center">
+
+**The same Duo on your computer**
+
+<img src="assets/pc.webp" width="780" alt="Animation: Duo on a computer, moving through Home, Stats, Shared and dark mode">
+
+</div>
+
+<sub>Sample data.</sub>
 
 - **Add it in seconds.** Type the amount, pick a category, save. Rent and other regular bills can fill themselves in.
 - **See where your money goes.** Spending by day, week, month and year, by category, and compared with last month.
