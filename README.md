@@ -9,7 +9,7 @@
 Track what you spend, share bills with your partner, and split trips with friends.<br>
 Free, with no ads. For Android, Windows and any browser.
 
-[![Android](https://img.shields.io/badge/Android-Download_5.23-16171b?style=for-the-badge&logo=android&logoColor=white&labelColor=3ddc84)](https://github.com/ranjan-sarkar/duo-release/releases/download/android-v5.23/Duo-5.23.apk)
+[![Android](https://img.shields.io/badge/Android-Download_5.23.1-16171b?style=for-the-badge&logo=android&logoColor=white&labelColor=3ddc84)](https://github.com/ranjan-sarkar/duo-release/releases/download/android-v5.23.1/Duo-5.23.1.apk)
 [![Windows](https://img.shields.io/badge/Windows-Download_5.9.0-16171b?style=for-the-badge&labelColor=0078d4)](https://github.com/ranjan-sarkar/duo-release/releases/download/windows-v5.9.0/Duo-Setup-5.9.0.exe)
 [![Web](https://img.shields.io/badge/Web-Open_Duo-16171b?style=for-the-badge&labelColor=7a8f1a)](https://duo-expense.web.app)
 
@@ -23,7 +23,7 @@ Free, with no ads. For Android, Windows and any browser.
 
 | Your device | How to get it |
 | --- | --- |
-| **Android** 7 or later | [Download Duo 5.23](https://github.com/ranjan-sarkar/duo-release/releases/download/android-v5.23/Duo-5.23.apk), open the file and tap Install |
+| **Android** 7 or later | [Download Duo 5.23.1](https://github.com/ranjan-sarkar/duo-release/releases/download/android-v5.23.1/Duo-5.23.1.apk), open the file and tap Install |
 | **Windows** 10 or 11 | [Download Duo 5.9.0](https://github.com/ranjan-sarkar/duo-release/releases/download/windows-v5.9.0/Duo-Setup-5.9.0.exe) and run it |
 | **iPhone and iPad** | Open [duo-expense.web.app](https://duo-expense.web.app) in Safari, then Share → Add to Home Screen |
 | **Mac, Linux, anything else** | Use [duo-expense.web.app](https://duo-expense.web.app) in your browser |
